@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[No of rows are::7]]>
+    </line>
+    <line>
+      <![CDATA[No of rows are::7]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-04T14:25:35 IST" name="DataDrivenFramework" finished-at="2026-01-04T14:26:04 IST" duration-ms="29177">
+    <groups>
+    </groups>
+    <test started-at="2026-01-04T14:25:35 IST" name="ValidLogin" finished-at="2026-01-04T14:25:56 IST" duration-ms="20789">
+      <class name="driverFactory.AdminLoginValidData">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFactory.AdminLoginValidData@4b741d6d]" started-at="2026-01-04T14:25:35 IST" name="setUp" finished-at="2026-01-04T14:25:39 IST" duration-ms="4006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="startTest()[pri:0, instance:driverFactory.AdminLoginValidData@4b741d6d]" started-at="2026-01-04T14:25:39 IST" name="startTest" finished-at="2026-01-04T14:25:55 IST" duration-ms="16301" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows are::7]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:driverFactory.AdminLoginValidData@4b741d6d]" started-at="2026-01-04T14:25:55 IST" name="tearDown" finished-at="2026-01-04T14:25:56 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- driverFactory.AdminLoginValidData -->
+    </test> <!-- ValidLogin -->
+    <test started-at="2026-01-04T14:25:56 IST" name="InvalidLogin" finished-at="2026-01-04T14:26:04 IST" duration-ms="8357">
+      <class name="driverFactory.AdminLoginInvaliddata">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFactory.AdminLoginInvaliddata@43df23d3]" started-at="2026-01-04T14:25:56 IST" name="setUp" finished-at="2026-01-04T14:25:58 IST" duration-ms="2468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="startTest()[pri:0, instance:driverFactory.AdminLoginInvaliddata@43df23d3]" started-at="2026-01-04T14:25:58 IST" name="startTest" finished-at="2026-01-04T14:26:04 IST" duration-ms="5665" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows are::7]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:driverFactory.AdminLoginInvaliddata@43df23d3]" started-at="2026-01-04T14:26:04 IST" name="tearDown" finished-at="2026-01-04T14:26:04 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- driverFactory.AdminLoginInvaliddata -->
+    </test> <!-- InvalidLogin -->
+  </suite> <!-- DataDrivenFramework -->
+</testng-results>
